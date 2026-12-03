@@ -129,24 +129,6 @@ Comprehensive full-stack management platform engineered to automate organization
 
 <td width="50%" valign="top">
 
-<img src="assets/projects/fuelsync-preview.jpg" width="100%" alt="FuelSync Smart Fuel Management Mockup"/>
-
-### ⛽ FuelSync
-Smart fuel management solution designed to streamline fuel inventory, dispensing logs, quota allocations, and operational reporting.
-
-* **Key Highlights**: Real-time tracking interface, robust data validation, automated quota alerts, and Prisma ORM schema migrations.
-* **Tech Stack**: Next.js, TypeScript, Prisma, Tailwind CSS
-
-<br/>
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/mitihans-1)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0070F3?style=flat-square&logo=vercel&logoColor=white)](https://github.com/mitihans-1)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 <a href="https://high-school-portal.vercel.app" target="_blank">
   <img src="assets/projects/schoolpartal.png" width="100%" alt="High School Academic Portal Web Mockup"/>
 </a>
@@ -161,22 +143,6 @@ Comprehensive institutional portal providing student performance tracking, teach
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/mitihans-1/High-school-portal)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-0070F3?style=flat-square&logo=vercel&logoColor=white)](https://high-school-portal.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/projects/marketlink-preview.jpg" width="100%" alt="MarketLink Marketplace E-Commerce Mockup"/>
-
-### 🛒 MarketLink Marketplace
-E-commerce platform connecting buyers and vendors with dynamic product catalogs, faceted search filtering, and seamless cart management.
-
-* **Key Highlights**: Server-side rendering (SSR) for fast page loads, optimized search indices, modular cart state, and modern UI.
-* **Tech Stack**: Next.js, Node.js, MongoDB, Tailwind CSS
-
-<br/>
-
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/mitihans-1)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0070F3?style=flat-square&logo=vercel&logoColor=white)](https://github.com/mitihans-1)
 
 </td>
 </tr>
